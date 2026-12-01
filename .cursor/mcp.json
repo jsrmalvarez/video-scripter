@@ -12,6 +12,10 @@
         "PATH": "/home/jsrmalvarez/.local/node/bin:/home/jsrmalvarez/.local/bin:/usr/bin:/bin",
         "MELT_PATH": "/home/jsrmalvarez/.local/bin/melt"
       }
+    },
+    "broll-downloader": {
+      "command": "/home/jsrmalvarez/trabajo/broll_downloader/.venv/bin/broll-mcp",
+      "args": []
     }
   }
 }
