@@ -4,9 +4,9 @@ Guiones de vídeo en **español de España**, con markup de secciones y briefs d
 
 ## Skill
 
-La skill del agente está en [`.cursor/skills/guion-video/`](.cursor/skills/guion-video/).
+La skill del agente está en [`.agents/skills/guion-video/`](.agents/skills/guion-video/) (convención portable; Cursor también carga `.cursor/skills/`).
 
-Menciónala como `guion-video` o pide un guion de vídeo en este proyecto.
+Menciónala como `guion-video`, con `/guion-video`, o pide un guion de vídeo en este proyecto.
 
 Por defecto asume formato **16:9 1080p** y pregunta marca/canal, CTA y formato si hace falta. **No genera vídeo**: solo guion y descripciones para buscar o producir clips en otro flujo.
 
