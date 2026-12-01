@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "kdenlive": {
+      "command": "/home/jsrmalvarez/.local/share/kdenlive-mcp/kdenlive-mcp-1.2.1-linux-x64/kdenlive-mcp",
+      "args": [
+        "--root",
+        "/home/jsrmalvarez/trabajo/video-scripter",
+        "--client-id",
+        "cursor"
+      ],
+      "env": {
+        "PATH": "/home/jsrmalvarez/.local/node/bin:/home/jsrmalvarez/.local/bin:/usr/bin:/bin",
+        "MELT_PATH": "/home/jsrmalvarez/.local/bin/melt"
+      }
+    }
+  }
+}
