@@ -1,3 +1,7 @@
 .DS_Store
 *.swp
 .claude/
+.kdenlive-mcp/
+**/state.sqlite
+**/state.sqlite-shm
+**/state.sqlite-wal

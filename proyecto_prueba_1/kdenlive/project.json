@@ -1,0 +1,306 @@
+{
+  "assets": [
+    {
+      "id": "1f650144-4d3a-4b82-90ae-e8280d19fa8e",
+      "kind": "video",
+      "location": {
+        "kind": "external",
+        "path": "/home/jsrmalvarez/trabajo/video-scripter/proyecto_prueba_1/videos/negro_3s.mp4"
+      },
+      "name": "negro_3s.mp4",
+      "probe": {
+        "audio": null,
+        "durationFrames": 75,
+        "durationSeconds": 3,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+        "sizeBytes": 8128,
+        "video": {
+          "codec": "h264",
+          "colorPrimaries": null,
+          "colorSpace": null,
+          "colorTransfer": null,
+          "frameRate": {
+            "denominator": 1,
+            "numerator": 25
+          },
+          "height": 1080,
+          "pixelFormat": "yuv420p",
+          "rotation": 0,
+          "variableFrameRate": false,
+          "width": 1920
+        }
+      },
+      "sha256": "3e118f53e54e74f61787557e06ff365369aba7c5e4a6da6d0a2981d7d2030a6d"
+    },
+    {
+      "id": "c610ad9d-fd25-4b65-b16e-45722319756d",
+      "kind": "video",
+      "location": {
+        "kind": "external",
+        "path": "/home/jsrmalvarez/trabajo/video-scripter/proyecto_prueba_1/videos/vz-47388152_Luxury_Cruise_Ship_Sailing_in_Open_Sea_.mp4"
+      },
+      "name": "vz-47388152_Luxury_Cruise_Ship_Sailing_in_Open_Sea_.mp4",
+      "probe": {
+        "audio": null,
+        "durationFrames": 133,
+        "durationSeconds": 5.333333,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+        "sizeBytes": 4155075,
+        "video": {
+          "codec": "h264",
+          "colorPrimaries": null,
+          "colorSpace": null,
+          "colorTransfer": null,
+          "frameRate": {
+            "denominator": 1,
+            "numerator": 24
+          },
+          "height": 1080,
+          "pixelFormat": "yuv420p",
+          "rotation": 0,
+          "variableFrameRate": true,
+          "width": 1920
+        }
+      },
+      "sha256": "52e8e4669964e13f7762ef3250a6f7f53b34222f02c3865abe2a9e10c164056e"
+    },
+    {
+      "id": "202d5d62-03f9-44cc-877a-c954c8d0d7b1",
+      "kind": "av",
+      "location": {
+        "kind": "external",
+        "path": "/home/jsrmalvarez/trabajo/video-scripter/proyecto_prueba_1/videos/vz-72090202_An_airplane_wing_is_seen_flying_above_the_clouds.mp4"
+      },
+      "name": "vz-72090202_An_airplane_wing_is_seen_flying_above_the_clouds.mp4",
+      "probe": {
+        "audio": {
+          "channelLayout": "stereo",
+          "channels": 2,
+          "codec": "aac",
+          "sampleRate": 44100
+        },
+        "durationFrames": 142,
+        "durationSeconds": 5.666667,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+        "sizeBytes": 810296,
+        "video": {
+          "codec": "h264",
+          "colorPrimaries": "bt709",
+          "colorSpace": "bt709",
+          "colorTransfer": "bt709",
+          "frameRate": {
+            "denominator": 167,
+            "numerator": 4950
+          },
+          "height": 1080,
+          "pixelFormat": "yuv420p",
+          "rotation": 0,
+          "variableFrameRate": true,
+          "width": 1920
+        }
+      },
+      "sha256": "c9d8e25dbadd26ab37480f0180fb956f59f90263f959cc45d20bd0d4aab58027"
+    }
+  ],
+  "captions": [],
+  "createdAt": "2026-12-01T22:40:42.880Z",
+  "id": "a4ad85cd-d1f6-4fd2-ae52-1c5d52cbfbcc",
+  "markers": [],
+  "masterEffects": [],
+  "name": "prueba_avion_barco",
+  "revision": 5,
+  "schemaVersion": 2,
+  "settings": {
+    "audioSampleRate": 48000,
+    "color": {
+      "matrix": "bt709",
+      "primaries": "bt709",
+      "range": "limited",
+      "transfer": "bt709"
+    },
+    "exportDefaults": {
+      "audioCodec": "aac",
+      "profile": "youtube-1080p",
+      "videoCodec": "libx264"
+    },
+    "fps": {
+      "denominator": 1,
+      "numerator": 25
+    },
+    "height": 1080,
+    "width": 1920
+  },
+  "texts": [
+    {
+      "end": 400,
+      "id": "29eac82d-580c-4970-bb1a-aa3c0e4bcb98",
+      "start": 325,
+      "style": {
+        "backgroundColor": "#00000000",
+        "color": "#ffffffff",
+        "fontFamily": "Sans",
+        "fontSize": 48,
+        "height": 0.1,
+        "horizontalAlign": "center",
+        "preset": "default",
+        "verticalAlign": "top",
+        "width": 0.88,
+        "x": 0.06,
+        "y": 0.06
+      },
+      "text": "Credits: vecteezy.com"
+    }
+  ],
+  "tracks": [
+    {
+      "clips": [
+        {
+          "assetId": "1f650144-4d3a-4b82-90ae-e8280d19fa8e",
+          "audio": {
+            "muted": false,
+            "pan": 0,
+            "volume": 1
+          },
+          "crop": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "effects": [],
+          "id": "d1d4de3f-9c70-4e20-858b-d8cdc809163e",
+          "linkedClipIds": [],
+          "name": "negro_3s.mp4",
+          "opacity": 1,
+          "propertyKeyframes": {},
+          "sourceIn": 0,
+          "sourceOut": 75,
+          "speed": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "timelineStart": 0,
+          "transform": {
+            "height": 1,
+            "rotation": 0,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "assetId": "202d5d62-03f9-44cc-877a-c954c8d0d7b1",
+          "audio": {
+            "muted": false,
+            "pan": 0,
+            "volume": 1
+          },
+          "crop": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "effects": [],
+          "id": "e09966d2-6bd3-4393-8721-e71f885f126b",
+          "linkedClipIds": [],
+          "name": "vz-72090202_An_airplane_wing_is_seen_flying_above_the_clouds.mp4",
+          "opacity": 1,
+          "propertyKeyframes": {},
+          "sourceIn": 0,
+          "sourceOut": 125,
+          "speed": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "timelineStart": 75,
+          "transform": {
+            "height": 1,
+            "rotation": 0,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "assetId": "c610ad9d-fd25-4b65-b16e-45722319756d",
+          "audio": {
+            "muted": false,
+            "pan": 0,
+            "volume": 1
+          },
+          "crop": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "effects": [],
+          "id": "56f785ba-9e5d-49f6-901d-b71856017c42",
+          "linkedClipIds": [],
+          "name": "vz-47388152_Luxury_Cruise_Ship_Sailing_in_Open_Sea_.mp4",
+          "opacity": 1,
+          "propertyKeyframes": {},
+          "sourceIn": 0,
+          "sourceOut": 125,
+          "speed": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "timelineStart": 200,
+          "transform": {
+            "height": 1,
+            "rotation": 0,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "assetId": "1f650144-4d3a-4b82-90ae-e8280d19fa8e",
+          "audio": {
+            "muted": false,
+            "pan": 0,
+            "volume": 1
+          },
+          "crop": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "effects": [],
+          "id": "7ba22dd9-8647-4750-84fd-23cada71e4f8",
+          "linkedClipIds": [],
+          "name": "negro_3s.mp4",
+          "opacity": 1,
+          "propertyKeyframes": {},
+          "sourceIn": 0,
+          "sourceOut": 75,
+          "speed": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "timelineStart": 325,
+          "transform": {
+            "height": 1,
+            "rotation": 0,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "effects": [],
+      "hidden": false,
+      "id": "e3e481c2-437c-4b3d-833c-35c761452c91",
+      "kind": "video",
+      "locked": false,
+      "muted": false,
+      "name": "V1",
+      "syncLocked": true
+    }
+  ],
+  "transitions": [],
+  "updatedAt": "2026-12-01T22:41:23.933Z"
+}
